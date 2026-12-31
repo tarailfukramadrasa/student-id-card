@@ -20,5 +20,5 @@ will be placed when a card is made.
   The original PNG (1306×2038) is embedded inside it as base64, because
   the GitHub connector pushes UTF-8 text files only; the PNG can be
   recovered exactly from the embedded data.
-- Original PNG size: 418256 bytes
-- Original PNG SHA256: 6951c2b9f5a6f00ddcbad3c9a6a82104398de4be8da12ae1c3f9729abef3af76
+- Original PNG size: 399362 bytes
+- Original PNG SHA256: 3ee8f87845b88e106ca35134f7c14a1f0c0393798c1dd9de6318b293b6de0770
